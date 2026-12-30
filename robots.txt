@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /ai-test.html
+Disallow: /backend/
+Disallow: /admin.html
+Sitemap: https://fundzy.co.in/sitemap.xml
