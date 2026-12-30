@@ -66,3 +66,9 @@
 @media(prefers-reduced-motion:reduce){
   #fz-launch{transition:none}
 }
+.fz-message.bot p{margin:0 0 8px;white-space:normal}.fz-message.bot p:last-child{margin-bottom:0}.fz-message.bot h4{font-size:13px;margin:10px 0 5px;color:inherit;font-weight:800}.fz-message.bot ul,.fz-message.bot ol{margin:4px 0 9px;padding-left:18px;white-space:normal}.fz-message.bot li{margin:4px 0}.fz-message.bot a{color:#5139b8;text-decoration:underline;overflow-wrap:anywhere}.fz-message.bot strong{font-weight:750}:root[data-theme="dark"] .fz-message.bot a{color:#634ad6}
+
+/* Do not cover newsletter controls or security verification on narrow screens. */
+body.fz-newsletter-in-view #fz-launch:not(.is-open){visibility:hidden;pointer-events:none}
+
+#fz-clear{flex-shrink:0}#fz-hint a{color:inherit;text-decoration:underline}#fz-hint{font-size:11px}#fz-head{gap:7px}#fz-head .fz-brand{min-width:0;flex:1}#fz-head .fz-brand-copy{min-width:0}@media(max-width:420px){#fz-head .fz-online{display:none}}

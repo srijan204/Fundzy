@@ -1,5 +1,5 @@
 /*
- * Fundzy catalogue: 51 scholarship programme entries.
+ * Fundzy base catalogue: 51 initial programme entries; NSP/state and international expansions are added by the subsequent data scripts.
  * Status is a dated discovery snapshot, not a live feed. Confirm the latest application window and scheme details on each official provider portal.
  * Course tags are search/discovery tags only; they do not guarantee course eligibility.
  */
